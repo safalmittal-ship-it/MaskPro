@@ -1,0 +1,32 @@
+# Build & Gradle
+.gradle/
+.gradle_home/
+.kotlin/
+.cxx/
+build/
+*/build/
+app/build/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Local & Signing Secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+google-services.json
+.env
+
+# Binaries & Dumps
+*.apk
+*.aab
+*.ap_
+*.dex
+*.hprof
+captures/
